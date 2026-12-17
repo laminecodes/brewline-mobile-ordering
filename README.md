@@ -5,7 +5,7 @@ A proposal and interactive prototype that lets George Washington University stud
 **[View the interactive prototype](https://fog-value-36036474.figma.site)**
 
 *Team project, The George Washington University, December 2025.*
-*Team: Mateo Moya, Careld Cruz, Awa Badjie, Thea Gomard, Lamine Diaby*
+*Team: Lamine Diaby (team lead; project schedule and critical path), Mateo Moya, Careld Cruz, Awa Badjie, Thea Gomard*
 
 ## The problem
 
